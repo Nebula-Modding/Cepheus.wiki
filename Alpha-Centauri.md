@@ -1,0 +1,3 @@
+Alpha Centauri is a system containing three stars, Rigil Kentaurus, Toliman, and Proxima Centauri. Rigil Kentaurus, sometimes referred to as Alpha Centauri A, is a yellow dwarf about the same size as Sol. Toliman, also referred to as Alpha Centauri B, is a orange dwarf, a little bit smaller than Sol. Proxima Centauri, or Alpha Centauri C, is a red dwarf.
+
+This page sucks, re-writing it before release.
