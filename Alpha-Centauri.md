@@ -1,1 +1,0 @@
-Alpha Centauri is a trinitary star system and the closest star system to Sol.
